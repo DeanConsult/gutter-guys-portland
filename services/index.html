@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gutter Services | Gutter Guys Portland</title>
+  <link rel="canonical" href="https://gutterguysportland.com/services/" />
+  <meta name="description" content="Gutter Guys Portland offers gutter cleaning, gutter repair, gutter replacement, seamless gutter installation, gutter guards and downspout work in Portland ME. Free estimates." />
+  <meta name="robots" content="index, follow" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --orange: #2f7d6a; --orange-dark: #215c4d; --dark: #0d1f1b; --white: #ffffff; --gray: #f5f6f8; --muted: #6b7280; --radius: 8px; --shadow: 0 2px 12px rgba(0,0,0,0.08); }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; color: #1a1a1a; background: var(--white); }
+    a { color: inherit; text-decoration: none; }
+    nav { background: var(--dark); padding: 0 24px; position: sticky; top: 0; z-index: 100; }
+    .nav-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .nav-brand { color: var(--white); font-weight: 800; font-size: 1.05rem; line-height: 1.2; }
+    .nav-brand span { color: #7fd4c0; }
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,0.85); font-size: 0.92rem; font-weight: 500; }
+    .btn-call { background: var(--orange); color: var(--white); padding: 9px 20px; border-radius: var(--radius); font-weight: 700; font-size: 0.88rem; white-space: nowrap; }
+    .hamburger { display: none; background: none; border: none; font-size: 1.6rem; color: var(--white); cursor: pointer; padding: 4px 8px; }
+    @media (max-width: 768px) {
+      .nav-links { display: flex; position: fixed; top: 64px; left: 0; right: 0; background: var(--dark); flex-direction: column; gap: 0; padding: 0 24px; max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+      .nav-links.open { max-height: 320px; padding-top: 8px; padding-bottom: 8px; }
+      .nav-links a { display: block; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
+      .btn-call { display: none; }
+      .hamburger { display: block; }
+    }
+    .ph { background: var(--dark); padding: 60px 24px; }
+    .ph-inner { max-width: 1100px; margin: 0 auto; }
+    .ph-label { font-size: 0.78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #7fd4c0; margin-bottom: 10px; }
+    .ph h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 800; color: var(--white); margin-bottom: 14px; }
+    .ph p { color: rgba(255,255,255,0.72); max-width: 580px; line-height: 1.75; }
+    .section { max-width: 1100px; margin: 0 auto; padding: 80px 24px; }
+    .section-label { font-size: 0.78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--orange); margin-bottom: 10px; }
+    .section-title { font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 800; color: var(--dark); margin-bottom: 14px; }
+    .section-sub { color: var(--muted); max-width: 600px; line-height: 1.75; margin-bottom: 48px; }
+    .services-list { display: flex; flex-direction: column; gap: 32px; }
+    .service-block { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; padding-bottom: 32px; border-bottom: 1px solid #e5e7eb; }
+    .service-block:last-child { border-bottom: none; }
+    @media (max-width: 768px) { .service-block { grid-template-columns: 1fr; } }
+    .service-block-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--orange); margin-bottom: 8px; }
+    .service-block h2 { font-size: 1.3rem; font-weight: 800; color: var(--dark); margin-bottom: 12px; }
+    .service-block p { color: var(--muted); line-height: 1.8; }
+    .service-block-aside { background: var(--gray); border-radius: 10px; padding: 24px; border-left: 4px solid var(--orange); }
+    .service-block-aside h3 { font-size: 0.92rem; font-weight: 700; color: var(--dark); margin-bottom: 12px; }
+    .service-block-aside ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .service-block-aside ul li { font-size: 0.87rem; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+    .service-block-aside ul li::before { content: ''; width: 6px; height: 6px; background: var(--orange); border-radius: 50%; flex-shrink: 0; }
+    .quick-list { background: var(--gray); padding: 60px 24px; }
+    .quick-inner { max-width: 1100px; margin: 0 auto; }
+    .quick-inner h2 { font-size: 1.4rem; font-weight: 800; color: var(--dark); margin-bottom: 28px; }
+    .quick-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+    .quick-item { background: var(--white); border-radius: 8px; padding: 12px 16px; font-size: 0.87rem; font-weight: 600; color: var(--dark); border-left: 3px solid var(--orange); box-shadow: var(--shadow); }
+    .cta-band { background: var(--orange); padding: 60px 24px; text-align: center; }
+    .cta-band h2 { font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 800; color: var(--white); margin-bottom: 10px; }
+    .cta-band p { color: rgba(255,255,255,0.82); max-width: 520px; margin: 0 auto 28px; }
+    .btn-white { display: inline-block; background: var(--white); color: var(--orange); padding: 14px 32px; border-radius: var(--radius); font-weight: 700; font-size: 1rem; }
+    footer { background: var(--dark); padding: 48px 24px 24px; }
+    .footer-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; margin-bottom: 36px; }
+    @media (max-width: 640px) { .footer-inner { grid-template-columns: 1fr; } }
+    .footer-brand { font-weight: 800; font-size: 1.05rem; color: var(--white); margin-bottom: 12px; }
+    .footer-brand span { color: #7fd4c0; }
+    .footer-desc { color: rgba(255,255,255,0.55); font-size: 0.85rem; line-height: 1.7; }
+    .footer-col h4 { color: rgba(255,255,255,0.5); font-size: 0.72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 14px; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul li a { color: rgba(255,255,255,0.7); font-size: 0.88rem; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .footer-bottom p { color: rgba(255,255,255,0.4); font-size: 0.8rem; }
+    .footer-bottom a { color: rgba(255,255,255,0.4); font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-brand"><a href="/">Portland <span>Gutter Guys</span></a></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="/">Home</a></li>
+      <li><a href="/about/">About Us</a></li>
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/#contact">Free Estimate</a></li>
+    </ul>
+    <a href="tel:2072887882" class="btn-call">Call 207-288-7882</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+  </div>
+</nav>
+
+<div class="ph">
+  <div class="ph-inner">
+    <p class="ph-label">What We Do</p>
+    <h1>Gutter Services in Portland ME</h1>
+    <p>From a seasonal cleaning to a complete seamless gutter installation, Gutter Guys Portland handles every kind of gutter work for homes and commercial buildings. Free no-obligation estimates on all work.</p>
+  </div>
+</div>
+
+<div class="section">
+  <p class="section-label">Our Services</p>
+  <h2 class="section-title">Everything We Do With Gutters</h2>
+  <p class="section-sub">Residential and commercial, across Portland and Greater Portland. If what you need is not on this list, call us and we will talk it through.</p>
+
+  <div class="services-list">
+
+    <div class="service-block">
+      <div>
+        <p class="service-block-label">Cleaning</p>
+        <h2>Gutter Cleaning</h2>
+        <p>Gutter cleaning is not a luxury in Portland &mdash; it is what keeps water out of your fascia, siding and foundation. As the leaves come down and debris builds up, gutters clog and rainwater spills over the edge or sits in the run. We clear out leaves, twigs and grit, flush the system through, and check that every downspout is actually carrying water away. Done regularly, it is the cheapest gutter work you will ever pay for, and it is what stops ice dams forming over the winter.</p>
+      </div>
+      <div class="service-block-aside">
+        <h3>What a Cleaning Covers</h3>
+        <ul>
+          <li>Leaf &amp; debris removal</li>
+          <li>Downspout clearing &amp; flushing</li>
+          <li>Gutter run flush-through</li>
+          <li>Drainage flow check</li>
+          <li>Loose bracket spot-check</li>
+          <li>Debris cleared from site</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="service-block">
+      <div>
+        <p class="service-block-label">Installation</p>
+        <h2>Seamless Gutter Installation</h2>
+        <p>A seamless gutter has no joints along its length, which removes the places where sectional gutters most often leak and clog. We measure the house, form the runs to fit, and hang them at the right pitch so water actually moves to the downspouts. Beyond keeping the building dry, a new gutter system tidies up the look of a house considerably. We will work through the material and profile options with you and quote the job properly before anything starts.</p>
+      </div>
+      <div class="service-block-aside">
+        <h3>Gutter Types We Install</h3>
+        <ul>
+          <li>Aluminum &amp; copper gutters</li>
+          <li>Steel, zinc &amp; vinyl gutters</li>
+          <li>K-style &amp; half-round profiles</li>
+          <li>Box-style &amp; fascia gutters</li>
+          <li>Seamless &amp; sectional systems</li>
+          <li>Matching downspouts</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="service-block">
+      <div>
+        <p class="service-block-label">Repair</p>
+        <h2>Gutter Repair</h2>
+        <p>Leaking seams, sagging sections, brackets pulling away from the fascia and dented or detached downspouts are all repairable, and all of them get worse and more expensive if left alone. A gutter that is not draining properly puts water against the building, and standing water leads to rot and mould. Our technicians work out what is actually wrong and fix that &mdash; if a repair will see you right, we would far rather do the repair than sell you a whole new system.</p>
+      </div>
+      <div class="service-block-aside">
+        <h3>Common Repairs</h3>
+        <ul>
+          <li>Leaking seams &amp; joints</li>
+          <li>Sagging or pulled-away runs</li>
+          <li>Re-pitching for proper flow</li>
+          <li>Bracket &amp; hanger replacement</li>
+          <li>Damaged downspout sections</li>
+          <li>Corner &amp; end-cap leaks</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="service-block">
+      <div>
+        <p class="service-block-label">Replacement</p>
+        <h2>Gutter Replacement</h2>
+        <p>Every gutter system reaches a point where patching it stops making financial sense. When yours gets there, we will say so plainly and quote a replacement. Whole-home gutter replacement is more affordable than most people assume, and switching from old sectional gutters to a seamless system usually means fewer problems for years afterwards. We handle the removal and disposal of the old gutters as part of the job.</p>
+      </div>
+      <div class="service-block-aside">
+        <h3>Replacement Includes</h3>
+        <ul>
+          <li>Free on-site assessment</li>
+          <li>Written estimate before work</li>
+          <li>Removal of the old system</li>
+          <li>Material &amp; profile options</li>
+          <li>Downspouts &amp; drainage included</li>
+          <li>Full clean-up afterwards</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="service-block">
+      <div>
+        <p class="service-block-label">Guards</p>
+        <h2>Gutter Guards &amp; Covers</h2>
+        <p>If your house sits under oaks or pines, guards cut down how often the gutters need clearing &mdash; sometimes dramatically. We fit covers and guard systems to existing gutters or as part of a new installation. They are not magic and they do not suit every roof, so we will give you a straight answer about whether they are worth it in your particular case rather than fitting them automatically.</p>
+      </div>
+      <div class="service-block-aside">
+        <h3>Guard Options</h3>
+        <ul>
+          <li>Mesh &amp; micro-mesh guards</li>
+          <li>Screen covers</li>
+          <li>Surface-tension systems</li>
+          <li>Fitted to existing gutters</li>
+          <li>Included with new installs</li>
+          <li>Honest suitability advice</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="service-block">
+      <div>
+        <p class="service-block-label">Drainage</p>
+        <h2>Downspouts &amp; Drainage</h2>
+        <p>Gutters only solve half the problem. If the downspouts dump water at the base of the wall, you have simply moved the puddle. We add, extend, reroute and replace downspouts so water leaves the roof and ends up far enough from the building to stop doing damage. On properties where the grading works against you, we will talk through the options for getting the water somewhere useful.</p>
+      </div>
+      <div class="service-block-aside">
+        <h3>Drainage Work</h3>
+        <ul>
+          <li>New downspout installation</li>
+          <li>Downspout extensions</li>
+          <li>Rerouting &amp; repositioning</li>
+          <li>Splash blocks</li>
+          <li>Clearing blocked downspouts</li>
+          <li>Foundation run-off advice</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="service-block">
+      <div>
+        <p class="service-block-label">Commercial</p>
+        <h2>Commercial Gutters</h2>
+        <p>We work on commercial buildings as well as houses &mdash; apartment blocks, retail units, offices and multi-unit properties across the Portland market. Commercial runs are longer, carry more water and are usually harder to get at, which makes regular maintenance more important rather than less. We can set up a cleaning schedule so it is handled before it becomes a problem for your tenants or your building.</p>
+      </div>
+      <div class="service-block-aside">
+        <h3>Commercial Services</h3>
+        <ul>
+          <li>Scheduled maintenance cleaning</li>
+          <li>Multi-unit &amp; apartment buildings</li>
+          <li>Retail &amp; office premises</li>
+          <li>Large-run gutter installation</li>
+          <li>Commercial repairs</li>
+          <li>Drainage assessments</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="quick-list">
+  <div class="quick-inner">
+    <h2>All Services at a Glance</h2>
+    <div class="quick-grid">
+      <div class="quick-item">Gutter Cleaning</div>
+      <div class="quick-item">Gutter Repair</div>
+      <div class="quick-item">Gutter Replacement</div>
+      <div class="quick-item">Seamless Gutter Installation</div>
+      <div class="quick-item">Gutter Guards</div>
+      <div class="quick-item">Gutter Covers</div>
+      <div class="quick-item">Downspout Installation</div>
+      <div class="quick-item">Downspout Extensions</div>
+      <div class="quick-item">Aluminum Gutters</div>
+      <div class="quick-item">Copper Gutters</div>
+      <div class="quick-item">Steel Gutters</div>
+      <div class="quick-item">Zinc Gutters</div>
+      <div class="quick-item">Vinyl Gutters</div>
+      <div class="quick-item">Wood Gutters</div>
+      <div class="quick-item">K-Style Gutters</div>
+      <div class="quick-item">Half-Round Gutters</div>
+      <div class="quick-item">Box-Style Gutters</div>
+      <div class="quick-item">Fascia Gutters</div>
+      <div class="quick-item">Sectional Gutters</div>
+      <div class="quick-item">Leaf &amp; Debris Removal</div>
+      <div class="quick-item">Ice Dam Prevention</div>
+      <div class="quick-item">Drainage Correction</div>
+      <div class="quick-item">Commercial Gutters</div>
+      <div class="quick-item">Free Estimates</div>
+    </div>
+  </div>
+</div>
+
+<div class="cta-band">
+  <h2>Ready to Get Your Gutters Sorted?</h2>
+  <p>Call today for a free, no-obligation estimate. We can usually get to your home within 24&ndash;48 hours.</p>
+  <a href="tel:2072887882" class="btn-white">Call 207-288-7882</a>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">Portland <span>Gutter Guys</span></div>
+      <p class="footer-desc">Gutter cleaning, repair, replacement and seamless installation in Portland ME. Over 20 years of experience. Residential and commercial. Locally owned and operated.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about/">About Us</a></li>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/#contact">Free Estimate</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="/services/">Gutter Cleaning</a></li>
+        <li><a href="/services/">Gutter Repair</a></li>
+        <li><a href="/services/">Seamless Installation</a></li>
+        <li><a href="/services/">Gutter Guards</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="yr"></span> Gutter Guys Portland. All rights reserved.</p>
+    <div style="display:flex;gap:16px;">
+      <a href="/privacy-policy/">Privacy Policy</a>
+      <a href="/resources/">Resources</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("yr").textContent = new Date().getFullYear();
+  document.getElementById("hamburger").addEventListener("click", function() {
+    document.getElementById("navLinks").classList.toggle("open");
+  });
+</script>
+</body>
+</html>
